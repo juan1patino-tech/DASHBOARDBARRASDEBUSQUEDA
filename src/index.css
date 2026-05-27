@@ -1,0 +1,45 @@
+@import "tailwindcss";
+@import url('https://unpkg.com/leaflet@1.9.4/dist/leaflet.css');
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700&display=swap');
+
+@theme {
+  --font-sans: "Inter", ui-sans-serif, system-ui, sans-serif;
+  --font-serif: "Playfair Display", ui-serif, Georgia, serif;
+  
+  --color-natural-bg: #F5F5F0;
+  --color-natural-text: #2D2D2A;
+  --color-natural-muted: #8E8E85;
+  --color-natural-border: #E6E6DF;
+  --color-natural-accent: #5A5A40;
+  --color-natural-surface: #F9F9F7;
+
+  --color-brand-green: #16a34a;
+  --color-brand-green-hover: #15803d;
+  --color-brand-green-soft: #dcfce7;
+  --color-brand-red: #dc2626;
+  --color-brand-red-hover: #b91c1c;
+  --color-brand-red-soft: #fee2e2;
+}
+
+body {
+  background-color: var(--color-natural-bg);
+  color: var(--color-natural-text);
+}
+
+.leaflet-container {
+  width: 100%;
+  height: 400px;
+  border-radius: 1rem;
+  z-index: 0;
+}
+
+/* Custom styles for echarts shadows and chart containers */
+.chart-container {
+  height: 500px;
+  width: 100%;
+}
+
+.bar-chart-container {
+  height: 800px; /* High to accommodate many labels */
+  width: 100%;
+}
